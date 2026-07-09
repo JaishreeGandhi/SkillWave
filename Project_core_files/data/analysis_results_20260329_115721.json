@@ -1,0 +1,2097 @@
+{
+  "pipeline": "analysis_forecasting_v1",
+  "trend_analysis": {
+    "metadata": {
+      "generated_at": "2026-03-29T11:57:19.851251",
+      "source": "processed_data",
+      "assumption": "Synthetic monthly baseline generated from snapshot counts until multi-run history exists",
+      "lookback_months": 12
+    },
+    "top_skills": [
+      {
+        "skill": "python",
+        "count": 73,
+        "category": "Programming Languages"
+      },
+      {
+        "skill": "sql",
+        "count": 72,
+        "category": "Databases"
+      },
+      {
+        "skill": "statistics",
+        "count": 40,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "data analysis",
+        "count": 40,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "machine learning",
+        "count": 37,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "pandas",
+        "count": 36,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "numpy",
+        "count": 36,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "git",
+        "count": 31,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "rest api",
+        "count": 31,
+        "category": "Web Frameworks & Libraries"
+      },
+      {
+        "skill": "docker",
+        "count": 31,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "java",
+        "count": 23,
+        "category": "Programming Languages"
+      },
+      {
+        "skill": "agile",
+        "count": 23,
+        "category": "Project Management & Methodologies"
+      },
+      {
+        "skill": "django",
+        "count": 7,
+        "category": "Web Frameworks & Libraries"
+      },
+      {
+        "skill": "flask",
+        "count": 7,
+        "category": "Web Frameworks & Libraries"
+      },
+      {
+        "skill": "tableau",
+        "count": 4,
+        "category": "Data Visualization"
+      }
+    ],
+    "monthly_series": {
+      "python": [
+        {
+          "month": "2025-04",
+          "count": 51
+        },
+        {
+          "month": "2025-05",
+          "count": 53
+        },
+        {
+          "month": "2025-06",
+          "count": 55
+        },
+        {
+          "month": "2025-07",
+          "count": 57
+        },
+        {
+          "month": "2025-08",
+          "count": 59
+        },
+        {
+          "month": "2025-09",
+          "count": 61
+        },
+        {
+          "month": "2025-10",
+          "count": 63
+        },
+        {
+          "month": "2025-11",
+          "count": 65
+        },
+        {
+          "month": "2025-12",
+          "count": 67
+        },
+        {
+          "month": "2026-01",
+          "count": 69
+        },
+        {
+          "month": "2026-02",
+          "count": 71
+        },
+        {
+          "month": "2026-03",
+          "count": 73
+        }
+      ],
+      "sql": [
+        {
+          "month": "2025-04",
+          "count": 50
+        },
+        {
+          "month": "2025-05",
+          "count": 52
+        },
+        {
+          "month": "2025-06",
+          "count": 54
+        },
+        {
+          "month": "2025-07",
+          "count": 56
+        },
+        {
+          "month": "2025-08",
+          "count": 58
+        },
+        {
+          "month": "2025-09",
+          "count": 60
+        },
+        {
+          "month": "2025-10",
+          "count": 62
+        },
+        {
+          "month": "2025-11",
+          "count": 64
+        },
+        {
+          "month": "2025-12",
+          "count": 66
+        },
+        {
+          "month": "2026-01",
+          "count": 68
+        },
+        {
+          "month": "2026-02",
+          "count": 70
+        },
+        {
+          "month": "2026-03",
+          "count": 72
+        }
+      ],
+      "statistics": [
+        {
+          "month": "2025-04",
+          "count": 28
+        },
+        {
+          "month": "2025-05",
+          "count": 29
+        },
+        {
+          "month": "2025-06",
+          "count": 30
+        },
+        {
+          "month": "2025-07",
+          "count": 31
+        },
+        {
+          "month": "2025-08",
+          "count": 32
+        },
+        {
+          "month": "2025-09",
+          "count": 33
+        },
+        {
+          "month": "2025-10",
+          "count": 35
+        },
+        {
+          "month": "2025-11",
+          "count": 36
+        },
+        {
+          "month": "2025-12",
+          "count": 37
+        },
+        {
+          "month": "2026-01",
+          "count": 38
+        },
+        {
+          "month": "2026-02",
+          "count": 39
+        },
+        {
+          "month": "2026-03",
+          "count": 40
+        }
+      ],
+      "data analysis": [
+        {
+          "month": "2025-04",
+          "count": 28
+        },
+        {
+          "month": "2025-05",
+          "count": 29
+        },
+        {
+          "month": "2025-06",
+          "count": 30
+        },
+        {
+          "month": "2025-07",
+          "count": 31
+        },
+        {
+          "month": "2025-08",
+          "count": 32
+        },
+        {
+          "month": "2025-09",
+          "count": 33
+        },
+        {
+          "month": "2025-10",
+          "count": 35
+        },
+        {
+          "month": "2025-11",
+          "count": 36
+        },
+        {
+          "month": "2025-12",
+          "count": 37
+        },
+        {
+          "month": "2026-01",
+          "count": 38
+        },
+        {
+          "month": "2026-02",
+          "count": 39
+        },
+        {
+          "month": "2026-03",
+          "count": 40
+        }
+      ],
+      "machine learning": [
+        {
+          "month": "2025-04",
+          "count": 26
+        },
+        {
+          "month": "2025-05",
+          "count": 27
+        },
+        {
+          "month": "2025-06",
+          "count": 28
+        },
+        {
+          "month": "2025-07",
+          "count": 29
+        },
+        {
+          "month": "2025-08",
+          "count": 30
+        },
+        {
+          "month": "2025-09",
+          "count": 31
+        },
+        {
+          "month": "2025-10",
+          "count": 32
+        },
+        {
+          "month": "2025-11",
+          "count": 33
+        },
+        {
+          "month": "2025-12",
+          "count": 34
+        },
+        {
+          "month": "2026-01",
+          "count": 35
+        },
+        {
+          "month": "2026-02",
+          "count": 36
+        },
+        {
+          "month": "2026-03",
+          "count": 37
+        }
+      ],
+      "pandas": [
+        {
+          "month": "2025-04",
+          "count": 25
+        },
+        {
+          "month": "2025-05",
+          "count": 26
+        },
+        {
+          "month": "2025-06",
+          "count": 27
+        },
+        {
+          "month": "2025-07",
+          "count": 28
+        },
+        {
+          "month": "2025-08",
+          "count": 29
+        },
+        {
+          "month": "2025-09",
+          "count": 30
+        },
+        {
+          "month": "2025-10",
+          "count": 31
+        },
+        {
+          "month": "2025-11",
+          "count": 32
+        },
+        {
+          "month": "2025-12",
+          "count": 33
+        },
+        {
+          "month": "2026-01",
+          "count": 34
+        },
+        {
+          "month": "2026-02",
+          "count": 35
+        },
+        {
+          "month": "2026-03",
+          "count": 36
+        }
+      ],
+      "numpy": [
+        {
+          "month": "2025-04",
+          "count": 25
+        },
+        {
+          "month": "2025-05",
+          "count": 26
+        },
+        {
+          "month": "2025-06",
+          "count": 27
+        },
+        {
+          "month": "2025-07",
+          "count": 28
+        },
+        {
+          "month": "2025-08",
+          "count": 29
+        },
+        {
+          "month": "2025-09",
+          "count": 30
+        },
+        {
+          "month": "2025-10",
+          "count": 31
+        },
+        {
+          "month": "2025-11",
+          "count": 32
+        },
+        {
+          "month": "2025-12",
+          "count": 33
+        },
+        {
+          "month": "2026-01",
+          "count": 34
+        },
+        {
+          "month": "2026-02",
+          "count": 35
+        },
+        {
+          "month": "2026-03",
+          "count": 36
+        }
+      ],
+      "git": [
+        {
+          "month": "2025-04",
+          "count": 22
+        },
+        {
+          "month": "2025-05",
+          "count": 23
+        },
+        {
+          "month": "2025-06",
+          "count": 23
+        },
+        {
+          "month": "2025-07",
+          "count": 24
+        },
+        {
+          "month": "2025-08",
+          "count": 25
+        },
+        {
+          "month": "2025-09",
+          "count": 26
+        },
+        {
+          "month": "2025-10",
+          "count": 27
+        },
+        {
+          "month": "2025-11",
+          "count": 28
+        },
+        {
+          "month": "2025-12",
+          "count": 28
+        },
+        {
+          "month": "2026-01",
+          "count": 29
+        },
+        {
+          "month": "2026-02",
+          "count": 30
+        },
+        {
+          "month": "2026-03",
+          "count": 31
+        }
+      ],
+      "rest api": [
+        {
+          "month": "2025-04",
+          "count": 22
+        },
+        {
+          "month": "2025-05",
+          "count": 23
+        },
+        {
+          "month": "2025-06",
+          "count": 23
+        },
+        {
+          "month": "2025-07",
+          "count": 24
+        },
+        {
+          "month": "2025-08",
+          "count": 25
+        },
+        {
+          "month": "2025-09",
+          "count": 26
+        },
+        {
+          "month": "2025-10",
+          "count": 27
+        },
+        {
+          "month": "2025-11",
+          "count": 28
+        },
+        {
+          "month": "2025-12",
+          "count": 28
+        },
+        {
+          "month": "2026-01",
+          "count": 29
+        },
+        {
+          "month": "2026-02",
+          "count": 30
+        },
+        {
+          "month": "2026-03",
+          "count": 31
+        }
+      ],
+      "docker": [
+        {
+          "month": "2025-04",
+          "count": 22
+        },
+        {
+          "month": "2025-05",
+          "count": 23
+        },
+        {
+          "month": "2025-06",
+          "count": 23
+        },
+        {
+          "month": "2025-07",
+          "count": 24
+        },
+        {
+          "month": "2025-08",
+          "count": 25
+        },
+        {
+          "month": "2025-09",
+          "count": 26
+        },
+        {
+          "month": "2025-10",
+          "count": 27
+        },
+        {
+          "month": "2025-11",
+          "count": 28
+        },
+        {
+          "month": "2025-12",
+          "count": 28
+        },
+        {
+          "month": "2026-01",
+          "count": 29
+        },
+        {
+          "month": "2026-02",
+          "count": 30
+        },
+        {
+          "month": "2026-03",
+          "count": 31
+        }
+      ],
+      "java": [
+        {
+          "month": "2025-04",
+          "count": 16
+        },
+        {
+          "month": "2025-05",
+          "count": 17
+        },
+        {
+          "month": "2025-06",
+          "count": 17
+        },
+        {
+          "month": "2025-07",
+          "count": 18
+        },
+        {
+          "month": "2025-08",
+          "count": 19
+        },
+        {
+          "month": "2025-09",
+          "count": 19
+        },
+        {
+          "month": "2025-10",
+          "count": 20
+        },
+        {
+          "month": "2025-11",
+          "count": 20
+        },
+        {
+          "month": "2025-12",
+          "count": 21
+        },
+        {
+          "month": "2026-01",
+          "count": 22
+        },
+        {
+          "month": "2026-02",
+          "count": 22
+        },
+        {
+          "month": "2026-03",
+          "count": 23
+        }
+      ],
+      "agile": [
+        {
+          "month": "2025-04",
+          "count": 16
+        },
+        {
+          "month": "2025-05",
+          "count": 17
+        },
+        {
+          "month": "2025-06",
+          "count": 17
+        },
+        {
+          "month": "2025-07",
+          "count": 18
+        },
+        {
+          "month": "2025-08",
+          "count": 19
+        },
+        {
+          "month": "2025-09",
+          "count": 19
+        },
+        {
+          "month": "2025-10",
+          "count": 20
+        },
+        {
+          "month": "2025-11",
+          "count": 20
+        },
+        {
+          "month": "2025-12",
+          "count": 21
+        },
+        {
+          "month": "2026-01",
+          "count": 22
+        },
+        {
+          "month": "2026-02",
+          "count": 22
+        },
+        {
+          "month": "2026-03",
+          "count": 23
+        }
+      ],
+      "django": [
+        {
+          "month": "2025-04",
+          "count": 5
+        },
+        {
+          "month": "2025-05",
+          "count": 5
+        },
+        {
+          "month": "2025-06",
+          "count": 5
+        },
+        {
+          "month": "2025-07",
+          "count": 5
+        },
+        {
+          "month": "2025-08",
+          "count": 6
+        },
+        {
+          "month": "2025-09",
+          "count": 6
+        },
+        {
+          "month": "2025-10",
+          "count": 6
+        },
+        {
+          "month": "2025-11",
+          "count": 6
+        },
+        {
+          "month": "2025-12",
+          "count": 6
+        },
+        {
+          "month": "2026-01",
+          "count": 7
+        },
+        {
+          "month": "2026-02",
+          "count": 7
+        },
+        {
+          "month": "2026-03",
+          "count": 7
+        }
+      ],
+      "flask": [
+        {
+          "month": "2025-04",
+          "count": 5
+        },
+        {
+          "month": "2025-05",
+          "count": 5
+        },
+        {
+          "month": "2025-06",
+          "count": 5
+        },
+        {
+          "month": "2025-07",
+          "count": 5
+        },
+        {
+          "month": "2025-08",
+          "count": 6
+        },
+        {
+          "month": "2025-09",
+          "count": 6
+        },
+        {
+          "month": "2025-10",
+          "count": 6
+        },
+        {
+          "month": "2025-11",
+          "count": 6
+        },
+        {
+          "month": "2025-12",
+          "count": 6
+        },
+        {
+          "month": "2026-01",
+          "count": 7
+        },
+        {
+          "month": "2026-02",
+          "count": 7
+        },
+        {
+          "month": "2026-03",
+          "count": 7
+        }
+      ],
+      "tableau": [
+        {
+          "month": "2025-04",
+          "count": 3
+        },
+        {
+          "month": "2025-05",
+          "count": 3
+        },
+        {
+          "month": "2025-06",
+          "count": 3
+        },
+        {
+          "month": "2025-07",
+          "count": 3
+        },
+        {
+          "month": "2025-08",
+          "count": 3
+        },
+        {
+          "month": "2025-09",
+          "count": 3
+        },
+        {
+          "month": "2025-10",
+          "count": 3
+        },
+        {
+          "month": "2025-11",
+          "count": 4
+        },
+        {
+          "month": "2025-12",
+          "count": 4
+        },
+        {
+          "month": "2026-01",
+          "count": 4
+        },
+        {
+          "month": "2026-02",
+          "count": 4
+        },
+        {
+          "month": "2026-03",
+          "count": 4
+        }
+      ]
+    },
+    "source_skill_counts": {
+      "Indeed": {
+        "python": 16,
+        "sql": 16,
+        "machine learning": 15,
+        "statistics": 15,
+        "pandas": 15,
+        "numpy": 15,
+        "data analysis": 15,
+        "generative ai": 1,
+        "apache spark": 1,
+        "etl": 1,
+        "data warehousing": 1,
+        "airflow": 1,
+        "aws": 1
+      },
+      "LinkedIn": {
+        "sql": 56,
+        "python": 57,
+        "data analysis": 25,
+        "statistics": 25,
+        "tableau": 4,
+        "power bi": 4,
+        "javascript": 1,
+        "react": 1,
+        "node.js": 1,
+        "html": 1,
+        "css": 1,
+        "git": 31,
+        "rest api": 31,
+        "django": 7,
+        "flask": 7,
+        "docker": 31,
+        "machine learning": 22,
+        "pandas": 21,
+        "numpy": 21,
+        "java": 23,
+        "agile": 23,
+        "aws": 1,
+        "generative ai": 2,
+        "tensorflow": 1,
+        "pytorch": 1,
+        "mlops": 1
+      }
+    },
+    "category_distribution": {
+      "Data Science & ML": 199,
+      "Programming Languages": 97,
+      "Databases": 72,
+      "Cloud & DevOps": 64,
+      "Web Frameworks & Libraries": 47,
+      "Project Management & Methodologies": 23,
+      "Data Visualization": 8,
+      "Web Technologies": 2
+    }
+  },
+  "forecasting": {
+    "metadata": {
+      "generated_at": "2026-03-29T11:57:21.149342",
+      "horizon_months": 6
+    },
+    "forecast_results": [
+      {
+        "skill": "python",
+        "category": "Programming Languages",
+        "current_count": 73,
+        "forecast_avg_next_n_months": 80.0,
+        "growth_pct": 9.59,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 75
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 77
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 79
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 81
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 83
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 85
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "sql",
+        "category": "Databases",
+        "current_count": 72,
+        "forecast_avg_next_n_months": 79.0,
+        "growth_pct": 9.72,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 74
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 76
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 78
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 80
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 82
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 84
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "statistics",
+        "category": "Data Science & ML",
+        "current_count": 40,
+        "forecast_avg_next_n_months": 44.17,
+        "growth_pct": 10.42,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 41
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 42
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 44
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 45
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 46
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 47
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "data analysis",
+        "category": "Data Science & ML",
+        "current_count": 40,
+        "forecast_avg_next_n_months": 44.17,
+        "growth_pct": 10.42,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 41
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 42
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 44
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 45
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 46
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 47
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "machine learning",
+        "category": "Data Science & ML",
+        "current_count": 37,
+        "forecast_avg_next_n_months": 40.5,
+        "growth_pct": 9.46,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 38
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 39
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 40
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 41
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 42
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 43
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "pandas",
+        "category": "Data Science & ML",
+        "current_count": 36,
+        "forecast_avg_next_n_months": 39.5,
+        "growth_pct": 9.72,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 37
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 38
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 39
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 40
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 41
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 42
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "numpy",
+        "category": "Data Science & ML",
+        "current_count": 36,
+        "forecast_avg_next_n_months": 39.5,
+        "growth_pct": 9.72,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 37
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 38
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 39
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 40
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 41
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 42
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "git",
+        "category": "Cloud & DevOps",
+        "current_count": 31,
+        "forecast_avg_next_n_months": 33.67,
+        "growth_pct": 8.6,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 32
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 32
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 33
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 34
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 35
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 36
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "rest api",
+        "category": "Web Frameworks & Libraries",
+        "current_count": 31,
+        "forecast_avg_next_n_months": 33.67,
+        "growth_pct": 8.6,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 32
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 32
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 33
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 34
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 35
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 36
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "docker",
+        "category": "Cloud & DevOps",
+        "current_count": 31,
+        "forecast_avg_next_n_months": 33.67,
+        "growth_pct": 8.6,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 32
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 32
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 33
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 34
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 35
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 36
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "java",
+        "category": "Programming Languages",
+        "current_count": 23,
+        "forecast_avg_next_n_months": 25.17,
+        "growth_pct": 9.42,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 24
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 24
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 25
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 25
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 26
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 27
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "agile",
+        "category": "Project Management & Methodologies",
+        "current_count": 23,
+        "forecast_avg_next_n_months": 25.17,
+        "growth_pct": 9.42,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 24
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 24
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 25
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 25
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 26
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 27
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "django",
+        "category": "Web Frameworks & Libraries",
+        "current_count": 7,
+        "forecast_avg_next_n_months": 7.67,
+        "growth_pct": 9.52,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 7
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 7
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 8
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 8
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 8
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 8
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "flask",
+        "category": "Web Frameworks & Libraries",
+        "current_count": 7,
+        "forecast_avg_next_n_months": 7.67,
+        "growth_pct": 9.52,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 7
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 7
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 8
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 8
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 8
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 8
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "tableau",
+        "category": "Data Visualization",
+        "current_count": 4,
+        "forecast_avg_next_n_months": 4.5,
+        "growth_pct": 12.5,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 4
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 4
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 4
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 5
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 5
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 5
+          }
+        ],
+        "model_used": "linear_regression"
+      }
+    ],
+    "top_rising_skills": [
+      {
+        "skill": "tableau",
+        "category": "Data Visualization",
+        "current_count": 4,
+        "forecast_avg_next_n_months": 4.5,
+        "growth_pct": 12.5,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 4
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 4
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 4
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 5
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 5
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 5
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "statistics",
+        "category": "Data Science & ML",
+        "current_count": 40,
+        "forecast_avg_next_n_months": 44.17,
+        "growth_pct": 10.42,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 41
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 42
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 44
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 45
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 46
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 47
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "data analysis",
+        "category": "Data Science & ML",
+        "current_count": 40,
+        "forecast_avg_next_n_months": 44.17,
+        "growth_pct": 10.42,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 41
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 42
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 44
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 45
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 46
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 47
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "sql",
+        "category": "Databases",
+        "current_count": 72,
+        "forecast_avg_next_n_months": 79.0,
+        "growth_pct": 9.72,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 74
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 76
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 78
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 80
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 82
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 84
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "pandas",
+        "category": "Data Science & ML",
+        "current_count": 36,
+        "forecast_avg_next_n_months": 39.5,
+        "growth_pct": 9.72,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 37
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 38
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 39
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 40
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 41
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 42
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "numpy",
+        "category": "Data Science & ML",
+        "current_count": 36,
+        "forecast_avg_next_n_months": 39.5,
+        "growth_pct": 9.72,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 37
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 38
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 39
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 40
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 41
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 42
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "python",
+        "category": "Programming Languages",
+        "current_count": 73,
+        "forecast_avg_next_n_months": 80.0,
+        "growth_pct": 9.59,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 75
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 77
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 79
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 81
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 83
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 85
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "django",
+        "category": "Web Frameworks & Libraries",
+        "current_count": 7,
+        "forecast_avg_next_n_months": 7.67,
+        "growth_pct": 9.52,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 7
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 7
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 8
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 8
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 8
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 8
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "flask",
+        "category": "Web Frameworks & Libraries",
+        "current_count": 7,
+        "forecast_avg_next_n_months": 7.67,
+        "growth_pct": 9.52,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 7
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 7
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 8
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 8
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 8
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 8
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "machine learning",
+        "category": "Data Science & ML",
+        "current_count": 37,
+        "forecast_avg_next_n_months": 40.5,
+        "growth_pct": 9.46,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 38
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 39
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 40
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 41
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 42
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 43
+          }
+        ],
+        "model_used": "linear_regression"
+      }
+    ],
+    "top_declining_skills": [
+      {
+        "skill": "git",
+        "category": "Cloud & DevOps",
+        "current_count": 31,
+        "forecast_avg_next_n_months": 33.67,
+        "growth_pct": 8.6,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 32
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 32
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 33
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 34
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 35
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 36
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "rest api",
+        "category": "Web Frameworks & Libraries",
+        "current_count": 31,
+        "forecast_avg_next_n_months": 33.67,
+        "growth_pct": 8.6,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 32
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 32
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 33
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 34
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 35
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 36
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "docker",
+        "category": "Cloud & DevOps",
+        "current_count": 31,
+        "forecast_avg_next_n_months": 33.67,
+        "growth_pct": 8.6,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 32
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 32
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 33
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 34
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 35
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 36
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "java",
+        "category": "Programming Languages",
+        "current_count": 23,
+        "forecast_avg_next_n_months": 25.17,
+        "growth_pct": 9.42,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 24
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 24
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 25
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 25
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 26
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 27
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "agile",
+        "category": "Project Management & Methodologies",
+        "current_count": 23,
+        "forecast_avg_next_n_months": 25.17,
+        "growth_pct": 9.42,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 24
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 24
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 25
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 25
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 26
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 27
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "machine learning",
+        "category": "Data Science & ML",
+        "current_count": 37,
+        "forecast_avg_next_n_months": 40.5,
+        "growth_pct": 9.46,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 38
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 39
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 40
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 41
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 42
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 43
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "django",
+        "category": "Web Frameworks & Libraries",
+        "current_count": 7,
+        "forecast_avg_next_n_months": 7.67,
+        "growth_pct": 9.52,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 7
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 7
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 8
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 8
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 8
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 8
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "flask",
+        "category": "Web Frameworks & Libraries",
+        "current_count": 7,
+        "forecast_avg_next_n_months": 7.67,
+        "growth_pct": 9.52,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 7
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 7
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 8
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 8
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 8
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 8
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "python",
+        "category": "Programming Languages",
+        "current_count": 73,
+        "forecast_avg_next_n_months": 80.0,
+        "growth_pct": 9.59,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 75
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 77
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 79
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 81
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 83
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 85
+          }
+        ],
+        "model_used": "linear_regression"
+      },
+      {
+        "skill": "sql",
+        "category": "Databases",
+        "current_count": 72,
+        "forecast_avg_next_n_months": 79.0,
+        "growth_pct": 9.72,
+        "trajectory": [
+          {
+            "month": "2026-04",
+            "forecast_count": 74
+          },
+          {
+            "month": "2026-05",
+            "forecast_count": 76
+          },
+          {
+            "month": "2026-06",
+            "forecast_count": 78
+          },
+          {
+            "month": "2026-07",
+            "forecast_count": 80
+          },
+          {
+            "month": "2026-08",
+            "forecast_count": 82
+          },
+          {
+            "month": "2026-09",
+            "forecast_count": 84
+          }
+        ],
+        "model_used": "linear_regression"
+      }
+    ]
+  }
+}

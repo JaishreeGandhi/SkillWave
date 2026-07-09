@@ -1,0 +1,1171 @@
+{
+  "jobs": [
+    {
+      "job_id": "indeed_0",
+      "title": "IT Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "salary": "Not specified",
+      "description": "No description",
+      "job_url": "https://www.indeed.com/rc/clk?jk=bd51d6e38d9fda1b&bb=jXo3-cKEPThQO95ZJcQZeCZ2FYAjG3x0oX2rgZ0uueepdGzb6ALDUGNNylpB5s8NjMPGKPhUVSlsGsJckHpfh5szBapgsKpbox_b9_bpNqWUp1nQbcbcTq3pzN8FXguE&xkcb=SoBk67M3n2Fm3qSsa50LbzkdCdPP&fccid=e676e89a7895f46c&vjs=3",
+      "source": "Indeed",
+      "scraped_date": "2026-02-17T21:57:09.052607"
+    },
+    {
+      "job_id": "indeed_1",
+      "title": "Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "salary": "Not specified",
+      "description": "No description",
+      "job_url": "https://www.indeed.com/rc/clk?jk=841c839701db1967&bb=jXo3-cKEPThQO95ZJcQZeD2jf3hYR5os3Ym6qxSRWkr2zcYWEwe5vXagPoTRCVGxTcM2M5YEhJMv1LTmXas6EskDNWB2lKBPmMEEPsW8QxgcukilXpiA4qHIWZcNx0vV&xkcb=SoDQ67M3n2Fm3qSsa50KbzkdCdPP&fccid=724b38263676110f&vjs=3",
+      "source": "Indeed",
+      "scraped_date": "2026-02-17T21:57:09.053390"
+    },
+    {
+      "job_id": "indeed_2",
+      "title": "Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "salary": "Not specified",
+      "description": "No description",
+      "job_url": "https://www.indeed.com/viewjob?jk=123456789abcdef0",
+      "source": "Indeed",
+      "scraped_date": "2026-02-17T21:57:09.054014"
+    },
+    {
+      "job_id": "indeed_3",
+      "title": "Entry Level Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "salary": "Not specified",
+      "description": "No description",
+      "job_url": "https://www.indeed.com/rc/clk?jk=b65e7472df9f9c50&bb=jXo3-cKEPThQO95ZJcQZeNGIMV5YRtqcsX28Q_fYWZ_QxgJLdlg2nrqN6y0kxdN3B6mtCtqfFbS_O78pN7AFwfRkCI_9z4ntKW11y3fKHDAZ70VTuqv4FtqQPbn6n1wp&xkcb=SoBN67M3n2Fm3qSsa50JbzkdCdPP&fccid=fe4188053b019b42&vjs=3",
+      "source": "Indeed",
+      "scraped_date": "2026-02-17T21:57:09.054560"
+    },
+    {
+      "job_id": "indeed_4",
+      "title": "Sr. Data Scientist, Marketing- 25010554",
+      "company": "N/A",
+      "location": "N/A",
+      "salary": "Not specified",
+      "description": "No description",
+      "job_url": "https://www.indeed.com/rc/clk?jk=97f2e8f43282959a&bb=jXo3-cKEPThQO95ZJcQZeB-nLCoP15PARabA7niTNkWQ2ROyJXYKC2afPjTUQsPyAq1AoxIKjSfyvN6RqcRtHB-knmJLOHz03ufHS3JPxjCyuzBNDnlgJidF0InUdZb9t82wl1Gm7Yg%3D&xkcb=SoD567M3n2Fm3qSsa50IbzkdCdPP&fccid=cd407f90055fdd0e&vjs=3",
+      "source": "Indeed",
+      "scraped_date": "2026-02-17T21:57:09.055763"
+    },
+    {
+      "job_id": "indeed_5",
+      "title": "Data Scientist I/II (Remote - US)",
+      "company": "N/A",
+      "location": "N/A",
+      "salary": "Not specified",
+      "description": "No description",
+      "job_url": "https://www.indeed.com/rc/clk?jk=7fcf53c1f7dbee22&bb=jXo3-cKEPThQO95ZJcQZeIV4JD364w2NtfjlnZj8vojpeU6UHES0Wx5Jxp-f7VUiEMvpINo4ts2_7REJidKTHoSmt9dhbyNmlZmg_X7gCdJUz8Dwc9cutCRQJDjp4OmR&xkcb=SoB367M3n2Fm3qSsa50PbzkdCdPP&fccid=0e5502aac81988bd&vjs=3",
+      "source": "Indeed",
+      "scraped_date": "2026-02-17T21:57:09.056924"
+    },
+    {
+      "job_id": "indeed_6",
+      "title": "Sr. Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "salary": "Not specified",
+      "description": "No description",
+      "job_url": "https://www.indeed.com/rc/clk?jk=54a4e4627f08fe91&bb=jXo3-cKEPThQO95ZJcQZeG767qhmycO5bx3_Xyk7QOZIBpdWXIHmL2eqA1nruA8znYXfdytwju_rqJqWXf0L1tc-RmudL5IR7doTiC3A9T3V5OSwh6se958yPnb-ncxT&xkcb=SoDD67M3n2Fm3qSsa50ObzkdCdPP&fccid=c35e48a915599698&vjs=3",
+      "source": "Indeed",
+      "scraped_date": "2026-02-17T21:57:09.058408"
+    },
+    {
+      "job_id": "indeed_7",
+      "title": "Data Scientist I - Remote",
+      "company": "N/A",
+      "location": "N/A",
+      "salary": "Not specified",
+      "description": "No description",
+      "job_url": "https://www.indeed.com/rc/clk?jk=9ec55c738d003ae3&bb=jXo3-cKEPThQO95ZJcQZeKCLAQyzq8UocokKE9xcGzmTdq5LF__MXN3e4E4zlsGa3k8Ey48CgE4QWyTImMNQzxRFz4B5te8Ns0c9S-v02wz_48ddteWg_oSXEV1BLMca&xkcb=SoBe67M3n2Fm3qSsa50NbzkdCdPP&fccid=829215e98a61c015&vjs=3",
+      "source": "Indeed",
+      "scraped_date": "2026-02-17T21:57:09.060458"
+    },
+    {
+      "job_id": "indeed_8",
+      "title": "AI-First Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "salary": "Not specified",
+      "description": "No description",
+      "job_url": "https://www.indeed.com/rc/clk?jk=84372b2f646e2b9d&bb=jXo3-cKEPThQO95ZJcQZeDbKhYfGDtzTyzb2hOe0A_PzjlmVyvrjT9x9PVXnsHQxzFSKyvQlsEs_13I7xKfJSVjm4RZkkltbFU5dnsGH5fro_6joDwAJp7LYJj1k_EN-&xkcb=SoDq67M3n2Fm3qSsa50MbzkdCdPP&fccid=e77ce15f3f6f94c7&vjs=3",
+      "source": "Indeed",
+      "scraped_date": "2026-02-17T21:57:09.062068"
+    },
+    {
+      "job_id": "indeed_9",
+      "title": "Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "salary": "Not specified",
+      "description": "No description",
+      "job_url": "https://www.indeed.com/rc/clk?jk=a365fa736500ca52&bb=jXo3-cKEPThQO95ZJcQZeCbWBzi6XYR3tKGGcmIK5w1ovY2mCF8BaC9xQW4becuw9hhY9IHCcrD1OKVOYI0PNhdXZziHrBkUmHCVcGDQCfUw2CFzmZRqM-XUAa0KQd-o&xkcb=SoAD67M3n2Fm3qSsa50DbzkdCdPP&fccid=1e428ab7586bb663&vjs=3",
+      "source": "Indeed",
+      "scraped_date": "2026-02-17T21:57:09.063268"
+    },
+    {
+      "job_id": "indeed_10",
+      "title": "Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "salary": "Not specified",
+      "description": "No description",
+      "job_url": "https://www.indeed.com/rc/clk?jk=26ed1c8b78dd4d49&bb=jXo3-cKEPThQO95ZJcQZeCyulB3eKu2GklP65BkPHIktghdAITEaBNpcuex96Aax4LV4IdsqXghYSE19jYXwA3Xo6t75k35XdXBHaUsXkKLLSleAqBdn3618CT83ZvAW&xkcb=SoC367M3n2Fm3qSsa50CbzkdCdPP&fccid=10d4f322e2d35b6d&vjs=3",
+      "source": "Indeed",
+      "scraped_date": "2026-02-17T21:57:09.064365"
+    },
+    {
+      "job_id": "indeed_11",
+      "title": "Data Engineer",
+      "company": "N/A",
+      "location": "N/A",
+      "salary": "Not specified",
+      "description": "No description",
+      "job_url": "https://www.indeed.com/rc/clk?jk=aed474e705fa929e&bb=jXo3-cKEPThQO95ZJcQZeDUBKtcoTMAIe3OckbRycfD2el6vEjdcfQL67HxuHbv2e-FFg99lWH4S1vbma-Jw6pltCWET2oplyoqGn-qVMyO1icT9ZFYOeas7jgWHS3vi&xkcb=SoAq67M3n2Fm3qSsa50BbzkdCdPP&fccid=3a71a4d2f7990a25&vjs=3",
+      "source": "Indeed",
+      "scraped_date": "2026-02-17T21:57:09.065511"
+    },
+    {
+      "job_id": "indeed_12",
+      "title": "Senior Data Scientist - Remote",
+      "company": "N/A",
+      "location": "N/A",
+      "salary": "Not specified",
+      "description": "No description",
+      "job_url": "https://www.indeed.com/rc/clk?jk=c901236b0ea181b1&bb=jXo3-cKEPThQO95ZJcQZeMq_vdBSQLm-7UWyJjX4JDZi-qFOnOc3vLkp8iYP_0Vf4pFXRAsH9xhS7zVov8CrfKwFspnZuXTcIU5D1nsMIyQuqsEpEHQ0pk7ir7R-Ok85&xkcb=SoCe67M3n2Fm3qSsa50AbzkdCdPP&fccid=e4c4ad85ebf29819&vjs=3",
+      "source": "Indeed",
+      "scraped_date": "2026-02-17T21:57:09.066882"
+    },
+    {
+      "job_id": "indeed_13",
+      "title": "Full Stack Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "salary": "Not specified",
+      "description": "No description",
+      "job_url": "https://www.indeed.com/rc/clk?jk=dd3b8a9127682ae9&bb=jXo3-cKEPThQO95ZJcQZeMVt1D75gzQPWMyu4KUqWmYfpUA0vwW-glJFxIsGudTwqOXmzjH9vfPAMjTDsvsXKD4T0KE1-buSthbf2cJbODzbe5EPVNoBAaEifcqMwFtG&xkcb=SoAQ67M3n2Fm3qSsa50HbzkdCdPP&fccid=799b51d01d4cbe9d&vjs=3",
+      "source": "Indeed",
+      "scraped_date": "2026-02-17T21:57:09.067704"
+    },
+    {
+      "job_id": "indeed_14",
+      "title": "Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "salary": "Not specified",
+      "description": "No description",
+      "job_url": "https://www.indeed.com/rc/clk?jk=17a54395cdd7d6e0&bb=jXo3-cKEPThQO95ZJcQZeBbJno1xKF3v7rzattKR4o0z9TsffmNgH-CBHGnGnxnY76Gi_WW2eSVpO0RMtXoABS_d1_0IT5j_4w3slw1G0_kMG5iVET_FvPk94PwV3VKA&xkcb=SoCk67M3n2Fm3qSsa50GbzkdCdPP&fccid=678f67d41be20380&vjs=3",
+      "source": "Indeed",
+      "scraped_date": "2026-02-17T21:57:09.068691"
+    },
+    {
+      "job_id": "indeed_15",
+      "title": "Senior Data Scientist - Marketing",
+      "company": "N/A",
+      "location": "N/A",
+      "salary": "Not specified",
+      "description": "No description",
+      "job_url": "https://www.indeed.com/rc/clk?jk=5ce1797ebbe128f9&bb=jXo3-cKEPThQO95ZJcQZeIMQGI_d2xWpNYtSKwlcyMEvXyvVEMJEon1lbP0kYibz4Z8xL2Tr3rjXCYgpqsym57zKkvZVVQwZpPFCQ6Wb4OL9Axwoc_vOs4iMnsboTjYX&xkcb=SoA567M3n2Fm3qSsa50FbzkdCdPP&fccid=3d84d04ee1741059&vjs=3",
+      "source": "Indeed",
+      "scraped_date": "2026-02-17T21:57:09.069818"
+    },
+    {
+      "job_id": "li_0",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-analyst-i-at-little-caesars-pizza-4373861431?position=1&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=nFhJSBF49dDYvfh4lqTYCw%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:37.944430"
+    },
+    {
+      "job_id": "li_1",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/junior-full-stack-engineer-%24250k-%24300k-salary-at-baton-corporation-4373590558?position=2&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=r356Po%2Bv4DyA90kwogEepA%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:38.051508"
+    },
+    {
+      "job_id": "li_2",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/python-engineer-truework-at-tessera-data-4370145514?position=3&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=dgsN%2FWcpUURsnY4DT4bf6g%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:38.150795"
+    },
+    {
+      "job_id": "li_3",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-analyst-healthcare-analytics-at-qualified-health-4373227818?position=4&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=wXEjxs4xQYxsqE8rlDjzbw%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:38.249962"
+    },
+    {
+      "job_id": "li_4",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-analyst-entry-level-at-lensa-4373964728?position=5&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=CdJBM6eY5j9f0Tnvl%2FN5OA%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:38.365041"
+    },
+    {
+      "job_id": "li_5",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/junior-data-scientist-at-wpromote-4372795503?position=6&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=GfLh6nqfsi1%2F6RPyjkul%2FA%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:38.472848"
+    },
+    {
+      "job_id": "li_6",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-i-at-nike-4373937055?position=7&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=32%2BKvD1%2BCo5oAHGyFpBFOw%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:38.575698"
+    },
+    {
+      "job_id": "li_7",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/python-developer-at-weekday-ai-yc-w21-4363244541?position=8&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=%2FY8LykIcJYyWomrJSLnIdQ%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:38.665688"
+    },
+    {
+      "job_id": "li_8",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/python-developer-us-at-weekday-ai-yc-w21-4363263201?position=9&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=YqCApp1edB68xnRxP7eHyQ%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:38.757949"
+    },
+    {
+      "job_id": "li_9",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/python-developer-at-largeton-group-4371624335?position=10&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=thmjqlmYi%2Bs1eJpqRWjmUQ%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:38.851657"
+    },
+    {
+      "job_id": "li_10",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-be-python-at-paypal-4363081581?position=11&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=eFfL0oHpUSzAQ9jiI5CwUw%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:38.951080"
+    },
+    {
+      "job_id": "li_11",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-developer-entry-level-at-lensa-4373964768?position=12&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=G%2FiFlwNpo36JuHcBOSK5XQ%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:39.045403"
+    },
+    {
+      "job_id": "li_12",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/python-developer-at-sciata-4370749465?position=13&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=1dXEsnxf4eWFGuyxWllCPA%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:39.132393"
+    },
+    {
+      "job_id": "li_13",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/python-developer-aws-gen-ai-at-saransh-inc-4372797573?position=14&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=8nQFqrgIqjha1bAktCKNRg%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:39.219067"
+    },
+    {
+      "job_id": "li_14",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/entry-level-data-analyst-remote-at-jobgether-4373575975?position=15&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=lO8UEmwbTfWpTW7rNQyXZA%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:39.304504"
+    },
+    {
+      "job_id": "li_15",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-etsy-4372940488?position=16&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=QzFR8nThAtoNSIXKw8f6iA%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:39.391746"
+    },
+    {
+      "job_id": "li_16",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/python-developer-entry-level-at-emonics-llc-4371151797?position=17&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=cdCl%2FqBdhvIvW3hCcd5eCA%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:39.482248"
+    },
+    {
+      "job_id": "li_17",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/entry-level-ai-software-engineer-at-lensa-4373970378?position=18&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=%2B17TdVNZp2VfO32fU06sQQ%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:39.567596"
+    },
+    {
+      "job_id": "li_18",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/junior-developer-at-onecloud-4373978298?position=19&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=2mrQoXmDJsH2MQzkE0keZA%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:39.658933"
+    },
+    {
+      "job_id": "li_19",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/python-developer-mid-to-sr-at-futrend-technology-inc-4371054455?position=20&pageNum=0&refId=u5MSaYQqQcxjpko7hRwonQ%3D%3D&trackingId=vVIHfezmL%2BwuaE1P7EcWmw%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:39.756811"
+    },
+    {
+      "job_id": "li_20",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-fullstack-early-career-at-notion-4334367155?position=1&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=yhVgEBLbrvTV4l%2FflZZ%2FMg%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:49.432114"
+    },
+    {
+      "job_id": "li_21",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-new-grads-at-giga-4362278914?position=2&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=la5hwfNX60uqGDP5q1%2BJWw%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:49.527618"
+    },
+    {
+      "job_id": "li_22",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-new-grads-at-giga-4370317193?position=3&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=MhhqE3za3wsBHP6iphNNJw%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:49.638361"
+    },
+    {
+      "job_id": "li_23",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-backend-at-tinder-4328991043?position=4&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=gm3vRaCIX4JW8RmI6cq3Gw%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:49.739819"
+    },
+    {
+      "job_id": "li_24",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-backend-at-tinder-4328991042?position=5&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=xLqIrJiW8NqA93ntAd1t6Q%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:49.836378"
+    },
+    {
+      "job_id": "li_25",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-new-grads-at-giga-4363132072?position=6&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=L300y3xW2BJvZC19uoMmGQ%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:49.942892"
+    },
+    {
+      "job_id": "li_26",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-frontend-at-linkedin-4365237330?position=7&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=YANdw3ELgREbAjJSY9Yo%2FQ%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:50.057224"
+    },
+    {
+      "job_id": "li_27",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-i-at-twitch-4325252246?position=8&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=mAztCncpzPQlxkJN8nPonQ%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:50.147719"
+    },
+    {
+      "job_id": "li_28",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-autonomy-new-grad-at-nuro-4327790555?position=9&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=zIU4083WTbWsjjiv%2BRl0QA%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:50.248376"
+    },
+    {
+      "job_id": "li_29",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-member-web-at-sofi-4365139502?position=10&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=Wo26ck5O184atluzUAUm9w%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:50.342896"
+    },
+    {
+      "job_id": "li_30",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-member-web-at-sofi-4365136587?position=11&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=wXvoRuN5BfW0y9RP6ZjnHQ%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:50.448176"
+    },
+    {
+      "job_id": "li_31",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-member-web-at-sofi-4365141450?position=12&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=yrjyiycTFhngw9GkJdw68w%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:50.537405"
+    },
+    {
+      "job_id": "li_32",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-at-twitch-4306008159?position=13&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=UQaGzbwG60cNk4LCzyWeDQ%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:50.626463"
+    },
+    {
+      "job_id": "li_33",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-member-web-at-sofi-4365129691?position=14&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=0pn15NiUZBKxqST98U%2FepA%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:50.715801"
+    },
+    {
+      "job_id": "li_34",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-i-at-nike-4373937055?position=15&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=mbXVeZlctbkhOTfj8ntzXA%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:50.797402"
+    },
+    {
+      "job_id": "li_35",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-1-at-intuit-4333562794?position=16&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=KpidE%2FLbvlBke%2FSJuOyfew%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:50.879607"
+    },
+    {
+      "job_id": "li_36",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-new-grad-at-scale-ai-4297642437?position=17&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=azkOTq%2FgpKuT1Xhll8Ox9g%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:50.974145"
+    },
+    {
+      "job_id": "li_37",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-5-tv-web-player-platform-at-netflix-4263512935?position=18&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=tvvzcNMj3ql60RoWW05E4w%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:51.059922"
+    },
+    {
+      "job_id": "li_38",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-i-at-twitch-4330534239?position=19&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=Dv1Tr4NVYk6owy%2BGpLDUww%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:51.141744"
+    },
+    {
+      "job_id": "li_39",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/software-engineer-member-web-at-sofi-4365142214?position=20&pageNum=0&refId=dtu6cOnZdNqA%2Bys4Qbb8aQ%3D%3D&trackingId=2RTnzBDoae3TnbdYhmIr3Q%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:57:51.233867"
+    },
+    {
+      "job_id": "li_40",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-at-netflix-4372081349?position=1&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=oB1nkkPlI4Og5R9aoPMdNQ%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:00.291512"
+    },
+    {
+      "job_id": "li_41",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-at-netflix-4372085343?position=2&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=diVuLrMmpCa63XF%2BkNTM7A%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:00.368374"
+    },
+    {
+      "job_id": "li_42",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-at-netflix-4372082370?position=3&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=rf6yTeGSh%2FEedYdtIqjGTg%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:00.442654"
+    },
+    {
+      "job_id": "li_43",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-at-netflix-4372070924?position=4&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=dth17KMmYVVibu%2BwOtmEmQ%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:00.520276"
+    },
+    {
+      "job_id": "li_44",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-at-netflix-4372093290?position=5&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=CVyCI8PYAHLtROTUtT99NA%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:00.600233"
+    },
+    {
+      "job_id": "li_45",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-at-netflix-4372087343?position=6&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=HPVC0kcNCG%2FRwCh5Jn0HJQ%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:00.674962"
+    },
+    {
+      "job_id": "li_46",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-at-netflix-4372082360?position=7&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=j6iCuQnUyHwW%2Fnt1vIr8JQ%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:00.751234"
+    },
+    {
+      "job_id": "li_47",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-at-netflix-4372075385?position=8&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=%2BX7W%2BNlgn1Fpm5Kggw7kcQ%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:00.828019"
+    },
+    {
+      "job_id": "li_48",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-at-netflix-4372092287?position=9&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=L10dbR4WMp0KPsjDSUeN9Q%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:00.900420"
+    },
+    {
+      "job_id": "li_49",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-intern-at-tinder-4323761210?position=10&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=v3%2FMO9pXETv8kFdEqw1VgA%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:00.977500"
+    },
+    {
+      "job_id": "li_50",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-at-netflix-4372076421?position=11&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=wWxmJ3OJBB3StxjIYhfEwA%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:01.050560"
+    },
+    {
+      "job_id": "li_51",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-at-netflix-4372076443?position=12&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=VMHcddw8YK6A%2BBDWElislg%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:01.123933"
+    },
+    {
+      "job_id": "li_52",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-at-netflix-4372084326?position=13&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=GqPxGMctTjQTzFe0ArDuoQ%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:01.204185"
+    },
+    {
+      "job_id": "li_53",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-i-integrity-at-tinder-4367025321?position=14&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=4wx63zoLQib2GVKxyC6mJw%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:01.298291"
+    },
+    {
+      "job_id": "li_54",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-l5-performance-marketing-at-netflix-4313094719?position=15&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=Qv89nd6i6tuloo4rC5DnwQ%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:01.372166"
+    },
+    {
+      "job_id": "li_55",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-i-integrity-at-tinder-4367011795?position=16&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=kBCuJpFLvxBEWuYCMh5Obw%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:01.447454"
+    },
+    {
+      "job_id": "li_56",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-l4-marketing-and-experience-dse-at-netflix-4341990612?position=17&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=0EYl5ZLitVxUbIaXjzo%2BGg%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:01.523442"
+    },
+    {
+      "job_id": "li_57",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-i-integrity-at-tinder-4367007948?position=18&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=pCabYtpDrkvT%2BJcbgbMkhg%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:01.597919"
+    },
+    {
+      "job_id": "li_58",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-product-analytics-at-meta-4301485474?position=19&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=au9fEXVBfX%2FuVXMfB2VgXQ%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:01.673174"
+    },
+    {
+      "job_id": "li_59",
+      "title": "",
+      "company": "",
+      "location": "",
+      "salary": "Not specified",
+      "description": "See full description on LinkedIn",
+      "job_url": "https://www.linkedin.com/jobs/view/data-scientist-analyst-at-medreview-inc-4361492622?position=20&pageNum=0&refId=OF12YtCnfun6guoEoQ3cLQ%3D%3D&trackingId=9dPjGIDj7pA1okef%2B%2FVyag%3D%3D",
+      "source": "LinkedIn",
+      "scraped_date": "2026-02-17T21:58:01.746324"
+    }
+  ],
+  "repos": [
+    {
+      "repo_name": "Jeffallan/claude-skills",
+      "repo_url": "https://github.com/Jeffallan/claude-skills",
+      "description": "66 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
+      "language": "Python",
+      "stars_today": "2,342 stars this week",
+      "extracted_skills": [
+        "AI"
+      ],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:18.017035"
+    },
+    {
+      "repo_name": "google/langextract",
+      "repo_url": "https://github.com/google/langextract",
+      "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
+      "language": "Python",
+      "stars_today": "7,658 stars this week",
+      "extracted_skills": [
+        "Python"
+      ],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:18.017447"
+    },
+    {
+      "repo_name": "p-e-w/heretic",
+      "repo_url": "https://github.com/p-e-w/heretic",
+      "description": "Fully automatic censorship removal for language models",
+      "language": "Python",
+      "stars_today": "1,697 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:18.017820"
+    },
+    {
+      "repo_name": "hsliuping/TradingAgents-CN",
+      "repo_url": "https://github.com/hsliuping/TradingAgents-CN",
+      "description": "基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版",
+      "language": "Python",
+      "stars_today": "1,299 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:18.018528"
+    },
+    {
+      "repo_name": "ruvnet/wifi-densepose",
+      "repo_url": "https://github.com/ruvnet/wifi-densepose",
+      "description": "Production-ready implementation of InvisPose - a revolutionary WiFi-based dense human pose estimation system that enables real-time full-body tracking through walls using commodity mesh routers",
+      "language": "Python",
+      "stars_today": "889 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:18.019124"
+    },
+    {
+      "repo_name": "HKUDS/RAG-Anything",
+      "repo_url": "https://github.com/HKUDS/RAG-Anything",
+      "description": "\"RAG-Anything: All-in-One RAG Framework\"",
+      "language": "Python",
+      "stars_today": "697 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:18.019755"
+    },
+    {
+      "repo_name": "karpathy/nanochat",
+      "repo_url": "https://github.com/karpathy/nanochat",
+      "description": "The best ChatGPT that $100 can buy.",
+      "language": "Python",
+      "stars_today": "803 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:18.020421"
+    },
+    {
+      "repo_name": "unslothai/unsloth",
+      "repo_url": "https://github.com/unslothai/unsloth",
+      "description": "Fine-tuning & Reinforcement Learning for LLMs. 🦥 Train OpenAI gpt-oss, DeepSeek, Qwen, Llama, Gemma, TTS 2x faster with 70% less VRAM.",
+      "language": "Python",
+      "stars_today": "546 stars this week",
+      "extracted_skills": [
+        "AI"
+      ],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:18.020959"
+    },
+    {
+      "repo_name": "hummingbot/hummingbot",
+      "repo_url": "https://github.com/hummingbot/hummingbot",
+      "description": "Open source software that helps you create and deploy high-frequency crypto trading bots",
+      "language": "Python",
+      "stars_today": "506 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:18.021757"
+    },
+    {
+      "repo_name": "cheahjs/free-llm-api-resources",
+      "repo_url": "https://github.com/cheahjs/free-llm-api-resources",
+      "description": "A list of free LLM inference resources accessible via API.",
+      "language": "Python",
+      "stars_today": "2,924 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:18.022527"
+    },
+    {
+      "repo_name": "element-hq/synapse",
+      "repo_url": "https://github.com/element-hq/synapse",
+      "description": "Synapse: Matrix homeserver written in Python/Twisted + Rust",
+      "language": "Python",
+      "stars_today": "141 stars this week",
+      "extracted_skills": [
+        "Python",
+        "Rust"
+      ],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:18.022982"
+    },
+    {
+      "repo_name": "bregman-arie/devops-exercises",
+      "repo_url": "https://github.com/bregman-arie/devops-exercises",
+      "description": "Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions",
+      "language": "Python",
+      "stars_today": "242 stars this week",
+      "extracted_skills": [
+        "Python",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "Azure",
+        "GCP"
+      ],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:18.023557"
+    },
+    {
+      "repo_name": "karpathy/nanoGPT",
+      "repo_url": "https://github.com/karpathy/nanoGPT",
+      "description": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
+      "language": "Python",
+      "stars_today": "555 stars this week",
+      "extracted_skills": [
+        "AI"
+      ],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:18.023957"
+    },
+    {
+      "repo_name": "coleam00/context-engineering-intro",
+      "repo_url": "https://github.com/coleam00/context-engineering-intro",
+      "description": "Context engineering is the new vibe coding - it's the way to actually make AI coding assistants work. Claude Code is the best for this so that's what this repo is centered around, but you can apply this strategy with any AI coding assistant!",
+      "language": "Python",
+      "stars_today": "142 stars this week",
+      "extracted_skills": [
+        "AI"
+      ],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:18.024428"
+    },
+    {
+      "repo_name": "THUDM/slime",
+      "repo_url": "https://github.com/THUDM/slime",
+      "description": "slime is an LLM post-training framework for RL Scaling.",
+      "language": "Python",
+      "stars_today": "481 stars this week",
+      "extracted_skills": [
+        "AI"
+      ],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:18.024886"
+    },
+    {
+      "repo_name": "anthropics/claude-quickstarts",
+      "repo_url": "https://github.com/anthropics/claude-quickstarts",
+      "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
+      "language": "Python",
+      "stars_today": "399 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:18.025310"
+    },
+    {
+      "repo_name": "databricks-solutions/ai-dev-kit",
+      "repo_url": "https://github.com/databricks-solutions/ai-dev-kit",
+      "description": "Databricks Toolkit for Coding Agents provided by Field Engineering",
+      "language": "Python",
+      "stars_today": "115 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:18.025746"
+    },
+    {
+      "repo_name": "TEN-framework/ten-framework",
+      "repo_url": "https://github.com/TEN-framework/ten-framework",
+      "description": "Open-source framework for conversational voice AI agents",
+      "language": "Python",
+      "stars_today": "156 stars this week",
+      "extracted_skills": [
+        "AI"
+      ],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:18.026213"
+    },
+    {
+      "repo_name": "yctimlin/mcp_excalidraw",
+      "repo_url": "https://github.com/yctimlin/mcp_excalidraw",
+      "description": "No description",
+      "language": "JavaScript",
+      "stars_today": "177 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:22.298365"
+    },
+    {
+      "repo_name": "qist/tvbox",
+      "repo_url": "https://github.com/qist/tvbox",
+      "description": "OK影视、tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。",
+      "language": "JavaScript",
+      "stars_today": "204 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:22.298808"
+    },
+    {
+      "repo_name": "pshenok/server-survival",
+      "repo_url": "https://github.com/pshenok/server-survival",
+      "description": "Tower defense game that teaches cloud architecture. Build infrastructure, survive traffic, learn scaling.",
+      "language": "JavaScript",
+      "stars_today": "538 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:22.299262"
+    },
+    {
+      "repo_name": "anuraghazra/github-readme-stats",
+      "repo_url": "https://github.com/anuraghazra/github-readme-stats",
+      "description": "⚡ Dynamically generated stats for your github readmes",
+      "language": "JavaScript",
+      "stars_today": "133 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:22.300114"
+    },
+    {
+      "repo_name": "qeeqbox/social-analyzer",
+      "repo_url": "https://github.com/qeeqbox/social-analyzer",
+      "description": "API, CLI, and Web App for analyzing and finding a person's profile in 1000 social media \\ websites",
+      "language": "JavaScript",
+      "stars_today": "278 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:22.300976"
+    },
+    {
+      "repo_name": "drawdb-io/drawdb",
+      "repo_url": "https://github.com/drawdb-io/drawdb",
+      "description": "Free, simple, and intuitive online database diagram editor and SQL generator.",
+      "language": "JavaScript",
+      "stars_today": "653 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:22.301409"
+    },
+    {
+      "repo_name": "SynkraAI/aios-core",
+      "repo_url": "https://github.com/SynkraAI/aios-core",
+      "description": "Synkra AIOS: AI-Orchestrated System for Full Stack Development - Core Framework v4.0",
+      "language": "JavaScript",
+      "stars_today": "770 stars this week",
+      "extracted_skills": [
+        "AI"
+      ],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:22.301997"
+    },
+    {
+      "repo_name": "aandrew-me/ytDownloader",
+      "repo_url": "https://github.com/aandrew-me/ytDownloader",
+      "description": "Desktop App for downloading Videos and Audios from hundreds of sites",
+      "language": "JavaScript",
+      "stars_today": "440 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:22.302529"
+    },
+    {
+      "repo_name": "louislam/uptime-kuma",
+      "repo_url": "https://github.com/louislam/uptime-kuma",
+      "description": "A fancy self-hosted monitoring tool",
+      "language": "JavaScript",
+      "stars_today": "315 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:22.303203"
+    },
+    {
+      "repo_name": "Stremio/stremio-web",
+      "repo_url": "https://github.com/Stremio/stremio-web",
+      "description": "Stremio - Freedom to Stream",
+      "language": "JavaScript",
+      "stars_today": "41 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:22.303688"
+    },
+    {
+      "repo_name": "processing/p5.js",
+      "repo_url": "https://github.com/processing/p5.js",
+      "description": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0?http://beta.p5js.org",
+      "language": "JavaScript",
+      "stars_today": "33 stars this week",
+      "extracted_skills": [],
+      "source": "GitHub",
+      "scraped_date": "2026-02-17T21:57:22.304261"
+    }
+  ],
+  "stats": {
+    "total_jobs": 76,
+    "total_repos": 29,
+    "jobs_by_source": {
+      "Indeed": 16,
+      "LinkedIn": 60
+    },
+    "repos_by_language": {
+      "Python": 18,
+      "JavaScript": 11
+    }
+  },
+  "mining_date": "2026-02-17T21:58:06.136057"
+}

@@ -1,0 +1,25 @@
+# Virtual environments and Python caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Node.js dependencies & build outputs
+node_modules/
+dist/
+build/
+*.log
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+
+# OS & Editor generated files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

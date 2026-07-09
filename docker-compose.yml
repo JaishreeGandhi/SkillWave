@@ -1,0 +1,46 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./skillwave-backend
+    ports:
+      - "5000:5000"
+    environment:
+      - FLASK_ENV=development
+      - DATABASE_URL=postgresql://skillwave:skillwave123@db:5432/skillwave
+      - JWT_SECRET_KEY=skillwave-jwt-secret-change-in-production
+      - CORS_ORIGINS=http://localhost:3000
+    depends_on:
+      - db
+    volumes:
+      - ./skillwave-backend:/app
+      - ./Project-AI_based_skill_demand_predictor/data:/data
+    command: python run.py
+
+  frontend:
+    build: ./skillwave-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - REACT_APP_API_URL=http://backend:5000/api
+    depends_on:
+      - backend
+    volumes:
+      - ./skillwave-frontend:/app
+      - /app/node_modules
+    stdin_open: true
+    tty: true
+
+  db:
+    image: postgres:15-alpine
+    environment:
+      - POSTGRES_USER=skillwave
+      - POSTGRES_PASSWORD=skillwave123
+      - POSTGRES_DB=skillwave
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+volumes:
+  postgres_data:

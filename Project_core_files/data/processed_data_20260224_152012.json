@@ -1,0 +1,3706 @@
+{
+  "metadata": {
+    "pipeline_version": "2.0",
+    "source_file": "C:\\Code_arena\\Project-AI_based_skill_demand_predictor\\data\\mining_results_20260217_215806.json",
+    "processing_date": "2026-02-24T15:20:12.701604",
+    "processor": "NLPDataPipeline"
+  },
+  "processed_jobs": [
+    {
+      "job_id": "indeed_0",
+      "title": "IT Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "source": "Indeed",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "indeed_1",
+      "title": "Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "source": "Indeed",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "indeed_2",
+      "title": "Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "source": "Indeed",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "indeed_3",
+      "title": "Entry Level Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "source": "Indeed",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "indeed_4",
+      "title": "Sr. Data Scientist, Marketing- 25010554",
+      "company": "N/A",
+      "location": "N/A",
+      "source": "Indeed",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "indeed_5",
+      "title": "Data Scientist I/II (Remote - US)",
+      "company": "N/A",
+      "location": "N/A",
+      "source": "Indeed",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "indeed_6",
+      "title": "Sr. Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "source": "Indeed",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "indeed_7",
+      "title": "Data Scientist I - Remote",
+      "company": "N/A",
+      "location": "N/A",
+      "source": "Indeed",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "indeed_8",
+      "title": "AI-First Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "source": "Indeed",
+      "extracted_skills": [
+        "generative ai",
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 8,
+      "skill_categories": {
+        "Data Science & ML": [
+          "generative ai",
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ],
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ]
+      }
+    },
+    {
+      "job_id": "indeed_9",
+      "title": "Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "source": "Indeed",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "indeed_10",
+      "title": "Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "source": "Indeed",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "indeed_11",
+      "title": "Data Engineer",
+      "company": "N/A",
+      "location": "N/A",
+      "source": "Indeed",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "apache spark",
+        "etl",
+        "data warehousing",
+        "airflow",
+        "aws"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "apache spark",
+          "etl",
+          "data warehousing",
+          "airflow"
+        ],
+        "Cloud & DevOps": [
+          "aws"
+        ]
+      }
+    },
+    {
+      "job_id": "indeed_12",
+      "title": "Senior Data Scientist - Remote",
+      "company": "N/A",
+      "location": "N/A",
+      "source": "Indeed",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "indeed_13",
+      "title": "Full Stack Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "source": "Indeed",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "indeed_14",
+      "title": "Data Scientist",
+      "company": "N/A",
+      "location": "N/A",
+      "source": "Indeed",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "indeed_15",
+      "title": "Senior Data Scientist - Marketing",
+      "company": "N/A",
+      "location": "N/A",
+      "source": "Indeed",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_0",
+      "title": "Data Analyst I",
+      "company": "Little Caesars Pizza",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "sql",
+        "python",
+        "data analysis",
+        "statistics",
+        "tableau",
+        "power bi"
+      ],
+      "skill_count": 6,
+      "skill_categories": {
+        "Databases": [
+          "sql"
+        ],
+        "Programming Languages": [
+          "python"
+        ],
+        "Data Science & ML": [
+          "data analysis",
+          "statistics"
+        ],
+        "Data Visualization": [
+          "tableau",
+          "power bi"
+        ]
+      }
+    },
+    {
+      "job_id": "li_1",
+      "title": "Junior Full Stack Engineer $250K $300K Salary",
+      "company": "Baton Corporation",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "javascript",
+        "react",
+        "node.js",
+        "sql",
+        "html",
+        "css",
+        "git",
+        "rest api"
+      ],
+      "skill_count": 8,
+      "skill_categories": {
+        "Programming Languages": [
+          "javascript"
+        ],
+        "Web Frameworks & Libraries": [
+          "react",
+          "node.js",
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Web Technologies": [
+          "html",
+          "css"
+        ],
+        "Cloud & DevOps": [
+          "git"
+        ]
+      }
+    },
+    {
+      "job_id": "li_2",
+      "title": "Python Engineer Truework",
+      "company": "Tessera Data",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "django",
+        "flask",
+        "rest api",
+        "sql",
+        "git",
+        "docker"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Web Frameworks & Libraries": [
+          "django",
+          "flask",
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ]
+      }
+    },
+    {
+      "job_id": "li_3",
+      "title": "Data Analyst Healthcare Analytics",
+      "company": "Qualified Health",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "sql",
+        "python",
+        "data analysis",
+        "statistics",
+        "tableau",
+        "power bi"
+      ],
+      "skill_count": 6,
+      "skill_categories": {
+        "Databases": [
+          "sql"
+        ],
+        "Programming Languages": [
+          "python"
+        ],
+        "Data Science & ML": [
+          "data analysis",
+          "statistics"
+        ],
+        "Data Visualization": [
+          "tableau",
+          "power bi"
+        ]
+      }
+    },
+    {
+      "job_id": "li_4",
+      "title": "Data Analyst Entry Level",
+      "company": "Lensa",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "sql",
+        "python",
+        "data analysis",
+        "statistics",
+        "tableau",
+        "power bi"
+      ],
+      "skill_count": 6,
+      "skill_categories": {
+        "Databases": [
+          "sql"
+        ],
+        "Programming Languages": [
+          "python"
+        ],
+        "Data Science & ML": [
+          "data analysis",
+          "statistics"
+        ],
+        "Data Visualization": [
+          "tableau",
+          "power bi"
+        ]
+      }
+    },
+    {
+      "job_id": "li_5",
+      "title": "Junior Data Scientist",
+      "company": "Wpromote",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_6",
+      "title": "Software Engineer I",
+      "company": "Nike",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_7",
+      "title": "Python Developer",
+      "company": "Weekday Ai Yc W21",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "django",
+        "flask",
+        "rest api",
+        "sql",
+        "git",
+        "docker"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Web Frameworks & Libraries": [
+          "django",
+          "flask",
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ]
+      }
+    },
+    {
+      "job_id": "li_8",
+      "title": "Python Developer Us",
+      "company": "Weekday Ai Yc W21",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "django",
+        "flask",
+        "rest api",
+        "sql",
+        "git",
+        "docker"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Web Frameworks & Libraries": [
+          "django",
+          "flask",
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ]
+      }
+    },
+    {
+      "job_id": "li_9",
+      "title": "Python Developer",
+      "company": "Largeton Group",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "django",
+        "flask",
+        "rest api",
+        "sql",
+        "git",
+        "docker"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Web Frameworks & Libraries": [
+          "django",
+          "flask",
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ]
+      }
+    },
+    {
+      "job_id": "li_10",
+      "title": "Software Engineer Be Python",
+      "company": "Paypal",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_11",
+      "title": "Software Developer Entry Level",
+      "company": "Lensa",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [],
+      "skill_count": 0,
+      "skill_categories": {}
+    },
+    {
+      "job_id": "li_12",
+      "title": "Python Developer",
+      "company": "Sciata",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "django",
+        "flask",
+        "rest api",
+        "sql",
+        "git",
+        "docker"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Web Frameworks & Libraries": [
+          "django",
+          "flask",
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ]
+      }
+    },
+    {
+      "job_id": "li_13",
+      "title": "Python Developer Aws Gen Ai",
+      "company": "Saransh Inc",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "aws",
+        "generative ai"
+      ],
+      "skill_count": 3,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Cloud & DevOps": [
+          "aws"
+        ],
+        "Data Science & ML": [
+          "generative ai"
+        ]
+      }
+    },
+    {
+      "job_id": "li_14",
+      "title": "Entry Level Data Analyst Remote",
+      "company": "Jobgether",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "sql",
+        "python",
+        "data analysis",
+        "statistics",
+        "tableau",
+        "power bi"
+      ],
+      "skill_count": 6,
+      "skill_categories": {
+        "Databases": [
+          "sql"
+        ],
+        "Programming Languages": [
+          "python"
+        ],
+        "Data Science & ML": [
+          "data analysis",
+          "statistics"
+        ],
+        "Data Visualization": [
+          "tableau",
+          "power bi"
+        ]
+      }
+    },
+    {
+      "job_id": "li_15",
+      "title": "Machine Learning Engineer",
+      "company": "Etsy",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "machine learning",
+        "python",
+        "tensorflow",
+        "pytorch",
+        "docker",
+        "mlops"
+      ],
+      "skill_count": 6,
+      "skill_categories": {
+        "Data Science & ML": [
+          "machine learning",
+          "tensorflow",
+          "pytorch",
+          "mlops"
+        ],
+        "Programming Languages": [
+          "python"
+        ],
+        "Cloud & DevOps": [
+          "docker"
+        ]
+      }
+    },
+    {
+      "job_id": "li_16",
+      "title": "Python Developer Entry Level",
+      "company": "Emonics Llc",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "django",
+        "flask",
+        "rest api",
+        "sql",
+        "git",
+        "docker"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Web Frameworks & Libraries": [
+          "django",
+          "flask",
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ]
+      }
+    },
+    {
+      "job_id": "li_17",
+      "title": "Entry Level Ai Software Engineer",
+      "company": "Lensa",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "generative ai",
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 8,
+      "skill_categories": {
+        "Data Science & ML": [
+          "generative ai"
+        ],
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_18",
+      "title": "Junior Developer",
+      "company": "Onecloud",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [],
+      "skill_count": 0,
+      "skill_categories": {}
+    },
+    {
+      "job_id": "li_19",
+      "title": "Python Developer Mid To Sr",
+      "company": "Futrend Technology Inc",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "django",
+        "flask",
+        "rest api",
+        "sql",
+        "git",
+        "docker"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Web Frameworks & Libraries": [
+          "django",
+          "flask",
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ]
+      }
+    },
+    {
+      "job_id": "li_20",
+      "title": "Software Engineer Fullstack Early Career",
+      "company": "Notion",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_21",
+      "title": "Software Engineer New Grads",
+      "company": "Giga",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_22",
+      "title": "Software Engineer New Grads",
+      "company": "Giga",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_23",
+      "title": "Software Engineer Backend",
+      "company": "Tinder",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_24",
+      "title": "Software Engineer Backend",
+      "company": "Tinder",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_25",
+      "title": "Software Engineer New Grads",
+      "company": "Giga",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_26",
+      "title": "Software Engineer Frontend",
+      "company": "Linkedin",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_27",
+      "title": "Software Engineer I",
+      "company": "Twitch",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_28",
+      "title": "Software Engineer Autonomy New Grad",
+      "company": "Nuro",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_29",
+      "title": "Software Engineer Member Web",
+      "company": "Sofi",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_30",
+      "title": "Software Engineer Member Web",
+      "company": "Sofi",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_31",
+      "title": "Software Engineer Member Web",
+      "company": "Sofi",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_32",
+      "title": "Software Engineer",
+      "company": "Twitch",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_33",
+      "title": "Software Engineer Member Web",
+      "company": "Sofi",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_34",
+      "title": "Software Engineer I",
+      "company": "Nike",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_35",
+      "title": "Software Engineer 1",
+      "company": "Intuit",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_36",
+      "title": "Software Engineer New Grad",
+      "company": "Scale Ai",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_37",
+      "title": "Software Engineer 5 Tv Web Player Platform",
+      "company": "Netflix",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_38",
+      "title": "Software Engineer I",
+      "company": "Twitch",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_39",
+      "title": "Software Engineer Member Web",
+      "company": "Sofi",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "java",
+        "git",
+        "rest api",
+        "sql",
+        "docker",
+        "agile"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "java"
+        ],
+        "Cloud & DevOps": [
+          "git",
+          "docker"
+        ],
+        "Web Frameworks & Libraries": [
+          "rest api"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Project Management & Methodologies": [
+          "agile"
+        ]
+      }
+    },
+    {
+      "job_id": "li_40",
+      "title": "Data Scientist",
+      "company": "Netflix",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_41",
+      "title": "Data Scientist",
+      "company": "Netflix",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_42",
+      "title": "Data Scientist",
+      "company": "Netflix",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_43",
+      "title": "Data Scientist",
+      "company": "Netflix",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_44",
+      "title": "Data Scientist",
+      "company": "Netflix",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_45",
+      "title": "Data Scientist",
+      "company": "Netflix",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_46",
+      "title": "Data Scientist",
+      "company": "Netflix",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_47",
+      "title": "Data Scientist",
+      "company": "Netflix",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_48",
+      "title": "Data Scientist",
+      "company": "Netflix",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_49",
+      "title": "Data Scientist Intern",
+      "company": "Tinder",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_50",
+      "title": "Data Scientist",
+      "company": "Netflix",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_51",
+      "title": "Data Scientist",
+      "company": "Netflix",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_52",
+      "title": "Data Scientist",
+      "company": "Netflix",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_53",
+      "title": "Data Scientist I Integrity",
+      "company": "Tinder",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_54",
+      "title": "Data Scientist L5 Performance Marketing",
+      "company": "Netflix",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_55",
+      "title": "Data Scientist I Integrity",
+      "company": "Tinder",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_56",
+      "title": "Data Scientist L4 Marketing And Experience Dse",
+      "company": "Netflix",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_57",
+      "title": "Data Scientist I Integrity",
+      "company": "Tinder",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_58",
+      "title": "Data Scientist Product Analytics",
+      "company": "Meta",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "job_id": "li_59",
+      "title": "Data Scientist Analyst",
+      "company": "Medreview Inc",
+      "location": "",
+      "source": "LinkedIn",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "machine learning",
+        "statistics",
+        "pandas",
+        "numpy",
+        "data analysis"
+      ],
+      "skill_count": 7,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql"
+        ],
+        "Data Science & ML": [
+          "machine learning",
+          "statistics",
+          "pandas",
+          "numpy",
+          "data analysis"
+        ]
+      }
+    }
+  ],
+  "processed_repos": [
+    {
+      "repo_name": "Jeffallan/claude-skills",
+      "description": "66 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
+      "language": "Python",
+      "stars_today": "2,342 stars this week",
+      "extracted_skills": [
+        "python"
+      ],
+      "skill_count": 1,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ]
+      }
+    },
+    {
+      "repo_name": "google/langextract",
+      "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
+      "language": "Python",
+      "stars_today": "7,658 stars this week",
+      "extracted_skills": [
+        "python"
+      ],
+      "skill_count": 1,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ]
+      }
+    },
+    {
+      "repo_name": "p-e-w/heretic",
+      "description": "Fully automatic censorship removal for language models",
+      "language": "Python",
+      "stars_today": "1,697 stars this week",
+      "extracted_skills": [
+        "python"
+      ],
+      "skill_count": 1,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ]
+      }
+    },
+    {
+      "repo_name": "hsliuping/TradingAgents-CN",
+      "description": "基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版",
+      "language": "Python",
+      "stars_today": "1,299 stars this week",
+      "extracted_skills": [
+        "python",
+        "llm"
+      ],
+      "skill_count": 2,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Data Science & ML": [
+          "llm"
+        ]
+      }
+    },
+    {
+      "repo_name": "ruvnet/wifi-densepose",
+      "description": "Production-ready implementation of InvisPose - a revolutionary WiFi-based dense human pose estimation system that enables real-time full-body tracking through walls using commodity mesh routers",
+      "language": "Python",
+      "stars_today": "889 stars this week",
+      "extracted_skills": [
+        "python"
+      ],
+      "skill_count": 1,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ]
+      }
+    },
+    {
+      "repo_name": "HKUDS/RAG-Anything",
+      "description": "\"RAG-Anything: All-in-One RAG Framework\"",
+      "language": "Python",
+      "stars_today": "697 stars this week",
+      "extracted_skills": [
+        "python"
+      ],
+      "skill_count": 1,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ]
+      }
+    },
+    {
+      "repo_name": "karpathy/nanochat",
+      "description": "The best ChatGPT that $100 can buy.",
+      "language": "Python",
+      "stars_today": "803 stars this week",
+      "extracted_skills": [
+        "python"
+      ],
+      "skill_count": 1,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ]
+      }
+    },
+    {
+      "repo_name": "unslothai/unsloth",
+      "description": "Fine-tuning & Reinforcement Learning for LLMs. 🦥 Train OpenAI gpt-oss, DeepSeek, Qwen, Llama, Gemma, TTS 2x faster with 70% less VRAM.",
+      "language": "Python",
+      "stars_today": "546 stars this week",
+      "extracted_skills": [
+        "reinforcement learning",
+        "python",
+        "less"
+      ],
+      "skill_count": 3,
+      "skill_categories": {
+        "Data Science & ML": [
+          "reinforcement learning"
+        ],
+        "Programming Languages": [
+          "python"
+        ],
+        "Web Technologies": [
+          "less"
+        ]
+      }
+    },
+    {
+      "repo_name": "hummingbot/hummingbot",
+      "description": "Open source software that helps you create and deploy high-frequency crypto trading bots",
+      "language": "Python",
+      "stars_today": "506 stars this week",
+      "extracted_skills": [
+        "python"
+      ],
+      "skill_count": 1,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ]
+      }
+    },
+    {
+      "repo_name": "cheahjs/free-llm-api-resources",
+      "description": "A list of free LLM inference resources accessible via API.",
+      "language": "Python",
+      "stars_today": "2,924 stars this week",
+      "extracted_skills": [
+        "python",
+        "llm"
+      ],
+      "skill_count": 2,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Data Science & ML": [
+          "llm"
+        ]
+      }
+    },
+    {
+      "repo_name": "element-hq/synapse",
+      "description": "Synapse: Matrix homeserver written in Python/Twisted + Rust",
+      "language": "Python",
+      "stars_today": "141 stars this week",
+      "extracted_skills": [
+        "python",
+        "rust"
+      ],
+      "skill_count": 2,
+      "skill_categories": {
+        "Programming Languages": [
+          "python",
+          "rust"
+        ]
+      }
+    },
+    {
+      "repo_name": "bregman-arie/devops-exercises",
+      "description": "Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions",
+      "language": "Python",
+      "stars_today": "242 stars this week",
+      "extracted_skills": [
+        "kubernetes",
+        "prometheus",
+        "terraform",
+        "ansible",
+        "jenkins",
+        "devops",
+        "docker",
+        "python",
+        "azure",
+        "linux",
+        "aws",
+        "sql",
+        "git",
+        "gcp",
+        "sre",
+        "elasticsearch"
+      ],
+      "skill_count": 16,
+      "skill_categories": {
+        "Cloud & DevOps": [
+          "kubernetes",
+          "prometheus",
+          "terraform",
+          "ansible",
+          "jenkins",
+          "docker",
+          "azure",
+          "linux",
+          "aws",
+          "git",
+          "gcp"
+        ],
+        "Project Management & Methodologies": [
+          "devops",
+          "sre"
+        ],
+        "Programming Languages": [
+          "python"
+        ],
+        "Databases": [
+          "sql",
+          "elasticsearch"
+        ]
+      }
+    },
+    {
+      "repo_name": "karpathy/nanoGPT",
+      "description": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
+      "language": "Python",
+      "stars_today": "555 stars this week",
+      "extracted_skills": [
+        "python"
+      ],
+      "skill_count": 1,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ]
+      }
+    },
+    {
+      "repo_name": "coleam00/context-engineering-intro",
+      "description": "Context engineering is the new vibe coding - it's the way to actually make AI coding assistants work. Claude Code is the best for this so that's what this repo is centered around, but you can apply this strategy with any AI coding assistant!",
+      "language": "Python",
+      "stars_today": "142 stars this week",
+      "extracted_skills": [
+        "python",
+        "generative ai"
+      ],
+      "skill_count": 2,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Data Science & ML": [
+          "generative ai"
+        ]
+      }
+    },
+    {
+      "repo_name": "THUDM/slime",
+      "description": "slime is an LLM post-training framework for RL Scaling.",
+      "language": "Python",
+      "stars_today": "481 stars this week",
+      "extracted_skills": [
+        "python",
+        "llm"
+      ],
+      "skill_count": 2,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Data Science & ML": [
+          "llm"
+        ]
+      }
+    },
+    {
+      "repo_name": "anthropics/claude-quickstarts",
+      "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
+      "language": "Python",
+      "stars_today": "399 stars this week",
+      "extracted_skills": [
+        "python"
+      ],
+      "skill_count": 1,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ]
+      }
+    },
+    {
+      "repo_name": "databricks-solutions/ai-dev-kit",
+      "description": "Databricks Toolkit for Coding Agents provided by Field Engineering",
+      "language": "Python",
+      "stars_today": "115 stars this week",
+      "extracted_skills": [
+        "python"
+      ],
+      "skill_count": 1,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ]
+      }
+    },
+    {
+      "repo_name": "TEN-framework/ten-framework",
+      "description": "Open-source framework for conversational voice AI agents",
+      "language": "Python",
+      "stars_today": "156 stars this week",
+      "extracted_skills": [
+        "python",
+        "generative ai"
+      ],
+      "skill_count": 2,
+      "skill_categories": {
+        "Programming Languages": [
+          "python"
+        ],
+        "Data Science & ML": [
+          "generative ai"
+        ]
+      }
+    },
+    {
+      "repo_name": "yctimlin/mcp_excalidraw",
+      "description": "No description",
+      "language": "JavaScript",
+      "stars_today": "177 stars this week",
+      "extracted_skills": [
+        "javascript"
+      ],
+      "skill_count": 1,
+      "skill_categories": {
+        "Programming Languages": [
+          "javascript"
+        ]
+      }
+    },
+    {
+      "repo_name": "qist/tvbox",
+      "description": "OK影视、tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。",
+      "language": "JavaScript",
+      "stars_today": "204 stars this week",
+      "extracted_skills": [
+        "javascript"
+      ],
+      "skill_count": 1,
+      "skill_categories": {
+        "Programming Languages": [
+          "javascript"
+        ]
+      }
+    },
+    {
+      "repo_name": "pshenok/server-survival",
+      "description": "Tower defense game that teaches cloud architecture. Build infrastructure, survive traffic, learn scaling.",
+      "language": "JavaScript",
+      "stars_today": "538 stars this week",
+      "extracted_skills": [
+        "javascript"
+      ],
+      "skill_count": 1,
+      "skill_categories": {
+        "Programming Languages": [
+          "javascript"
+        ]
+      }
+    },
+    {
+      "repo_name": "anuraghazra/github-readme-stats",
+      "description": "⚡ Dynamically generated stats for your github readmes",
+      "language": "JavaScript",
+      "stars_today": "133 stars this week",
+      "extracted_skills": [
+        "javascript",
+        "github"
+      ],
+      "skill_count": 2,
+      "skill_categories": {
+        "Programming Languages": [
+          "javascript"
+        ],
+        "Cloud & DevOps": [
+          "github"
+        ]
+      }
+    },
+    {
+      "repo_name": "qeeqbox/social-analyzer",
+      "description": "API, CLI, and Web App for analyzing and finding a person's profile in 1000 social media \\ websites",
+      "language": "JavaScript",
+      "stars_today": "278 stars this week",
+      "extracted_skills": [
+        "javascript"
+      ],
+      "skill_count": 1,
+      "skill_categories": {
+        "Programming Languages": [
+          "javascript"
+        ]
+      }
+    },
+    {
+      "repo_name": "drawdb-io/drawdb",
+      "description": "Free, simple, and intuitive online database diagram editor and SQL generator.",
+      "language": "JavaScript",
+      "stars_today": "653 stars this week",
+      "extracted_skills": [
+        "javascript",
+        "sql"
+      ],
+      "skill_count": 2,
+      "skill_categories": {
+        "Programming Languages": [
+          "javascript"
+        ],
+        "Databases": [
+          "sql"
+        ]
+      }
+    },
+    {
+      "repo_name": "SynkraAI/aios-core",
+      "description": "Synkra AIOS: AI-Orchestrated System for Full Stack Development - Core Framework v4.0",
+      "language": "JavaScript",
+      "stars_today": "770 stars this week",
+      "extracted_skills": [
+        "javascript",
+        "generative ai"
+      ],
+      "skill_count": 2,
+      "skill_categories": {
+        "Programming Languages": [
+          "javascript"
+        ],
+        "Data Science & ML": [
+          "generative ai"
+        ]
+      }
+    },
+    {
+      "repo_name": "aandrew-me/ytDownloader",
+      "description": "Desktop App for downloading Videos and Audios from hundreds of sites",
+      "language": "JavaScript",
+      "stars_today": "440 stars this week",
+      "extracted_skills": [
+        "javascript"
+      ],
+      "skill_count": 1,
+      "skill_categories": {
+        "Programming Languages": [
+          "javascript"
+        ]
+      }
+    },
+    {
+      "repo_name": "louislam/uptime-kuma",
+      "description": "A fancy self-hosted monitoring tool",
+      "language": "JavaScript",
+      "stars_today": "315 stars this week",
+      "extracted_skills": [
+        "javascript"
+      ],
+      "skill_count": 1,
+      "skill_categories": {
+        "Programming Languages": [
+          "javascript"
+        ]
+      }
+    },
+    {
+      "repo_name": "Stremio/stremio-web",
+      "description": "Stremio - Freedom to Stream",
+      "language": "JavaScript",
+      "stars_today": "41 stars this week",
+      "extracted_skills": [
+        "javascript"
+      ],
+      "skill_count": 1,
+      "skill_categories": {
+        "Programming Languages": [
+          "javascript"
+        ]
+      }
+    },
+    {
+      "repo_name": "processing/p5.js",
+      "description": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0?http://beta.p5js.org",
+      "language": "JavaScript",
+      "stars_today": "33 stars this week",
+      "extracted_skills": [
+        "javascript",
+        "express.js"
+      ],
+      "skill_count": 2,
+      "skill_categories": {
+        "Programming Languages": [
+          "javascript"
+        ],
+        "Web Frameworks & Libraries": [
+          "express.js"
+        ]
+      }
+    }
+  ],
+  "job_skill_analysis": {
+    "total_items_analyzed": 76,
+    "total_skill_mentions": 512,
+    "unique_skills_found": 30,
+    "avg_skills_per_item": 6.74,
+    "top_skills": [
+      {
+        "skill": "python",
+        "display_name": "Python",
+        "count": 73,
+        "percentage": 96.1,
+        "category": "Programming Languages"
+      },
+      {
+        "skill": "sql",
+        "display_name": "SQL",
+        "count": 72,
+        "percentage": 94.7,
+        "category": "Databases"
+      },
+      {
+        "skill": "statistics",
+        "display_name": "Statistics",
+        "count": 40,
+        "percentage": 52.6,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "data analysis",
+        "display_name": "Data Analysis",
+        "count": 40,
+        "percentage": 52.6,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "machine learning",
+        "display_name": "Machine Learning",
+        "count": 37,
+        "percentage": 48.7,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "pandas",
+        "display_name": "Pandas",
+        "count": 36,
+        "percentage": 47.4,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "numpy",
+        "display_name": "NumPy",
+        "count": 36,
+        "percentage": 47.4,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "git",
+        "display_name": "Git",
+        "count": 31,
+        "percentage": 40.8,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "rest api",
+        "display_name": "REST API",
+        "count": 31,
+        "percentage": 40.8,
+        "category": "Web Frameworks & Libraries"
+      },
+      {
+        "skill": "docker",
+        "display_name": "Docker",
+        "count": 31,
+        "percentage": 40.8,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "java",
+        "display_name": "Java",
+        "count": 23,
+        "percentage": 30.3,
+        "category": "Programming Languages"
+      },
+      {
+        "skill": "agile",
+        "display_name": "Agile",
+        "count": 23,
+        "percentage": 30.3,
+        "category": "Project Management & Methodologies"
+      },
+      {
+        "skill": "django",
+        "display_name": "Django",
+        "count": 7,
+        "percentage": 9.2,
+        "category": "Web Frameworks & Libraries"
+      },
+      {
+        "skill": "flask",
+        "display_name": "Flask",
+        "count": 7,
+        "percentage": 9.2,
+        "category": "Web Frameworks & Libraries"
+      },
+      {
+        "skill": "tableau",
+        "display_name": "Tableau",
+        "count": 4,
+        "percentage": 5.3,
+        "category": "Data Visualization"
+      },
+      {
+        "skill": "power bi",
+        "display_name": "Power BI",
+        "count": 4,
+        "percentage": 5.3,
+        "category": "Data Visualization"
+      },
+      {
+        "skill": "generative ai",
+        "display_name": "Generative AI",
+        "count": 3,
+        "percentage": 3.9,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "aws",
+        "display_name": "AWS",
+        "count": 2,
+        "percentage": 2.6,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "apache spark",
+        "display_name": "Apache Spark",
+        "count": 1,
+        "percentage": 1.3,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "etl",
+        "display_name": "ETL",
+        "count": 1,
+        "percentage": 1.3,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "data warehousing",
+        "display_name": "Data Warehousing",
+        "count": 1,
+        "percentage": 1.3,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "airflow",
+        "display_name": "Airflow",
+        "count": 1,
+        "percentage": 1.3,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "javascript",
+        "display_name": "JavaScript",
+        "count": 1,
+        "percentage": 1.3,
+        "category": "Programming Languages"
+      },
+      {
+        "skill": "react",
+        "display_name": "React",
+        "count": 1,
+        "percentage": 1.3,
+        "category": "Web Frameworks & Libraries"
+      },
+      {
+        "skill": "node.js",
+        "display_name": "Node.js",
+        "count": 1,
+        "percentage": 1.3,
+        "category": "Web Frameworks & Libraries"
+      },
+      {
+        "skill": "html",
+        "display_name": "HTML",
+        "count": 1,
+        "percentage": 1.3,
+        "category": "Web Technologies"
+      },
+      {
+        "skill": "css",
+        "display_name": "CSS",
+        "count": 1,
+        "percentage": 1.3,
+        "category": "Web Technologies"
+      },
+      {
+        "skill": "tensorflow",
+        "display_name": "TensorFlow",
+        "count": 1,
+        "percentage": 1.3,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "pytorch",
+        "display_name": "PyTorch",
+        "count": 1,
+        "percentage": 1.3,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "mlops",
+        "display_name": "MLOps",
+        "count": 1,
+        "percentage": 1.3,
+        "category": "Data Science & ML"
+      }
+    ],
+    "category_distribution": {
+      "Data Science & ML": 199,
+      "Programming Languages": 97,
+      "Databases": 72,
+      "Cloud & DevOps": 64,
+      "Web Frameworks & Libraries": 47,
+      "Project Management & Methodologies": 23,
+      "Data Visualization": 8,
+      "Web Technologies": 2
+    }
+  },
+  "repo_skill_analysis": {
+    "total_items_analyzed": 29,
+    "total_skill_mentions": 56,
+    "unique_skills_found": 24,
+    "avg_skills_per_item": 1.93,
+    "top_skills": [
+      {
+        "skill": "python",
+        "display_name": "Python",
+        "count": 18,
+        "percentage": 62.1,
+        "category": "Programming Languages"
+      },
+      {
+        "skill": "javascript",
+        "display_name": "JavaScript",
+        "count": 11,
+        "percentage": 37.9,
+        "category": "Programming Languages"
+      },
+      {
+        "skill": "llm",
+        "display_name": "LLM",
+        "count": 3,
+        "percentage": 10.3,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "generative ai",
+        "display_name": "Generative AI",
+        "count": 3,
+        "percentage": 10.3,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "sql",
+        "display_name": "SQL",
+        "count": 2,
+        "percentage": 6.9,
+        "category": "Databases"
+      },
+      {
+        "skill": "reinforcement learning",
+        "display_name": "Reinforcement Learning",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "less",
+        "display_name": "LESS",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Web Technologies"
+      },
+      {
+        "skill": "rust",
+        "display_name": "Rust",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Programming Languages"
+      },
+      {
+        "skill": "kubernetes",
+        "display_name": "Kubernetes",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "prometheus",
+        "display_name": "Prometheus",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "terraform",
+        "display_name": "Terraform",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "ansible",
+        "display_name": "Ansible",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "jenkins",
+        "display_name": "Jenkins",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "devops",
+        "display_name": "DevOps",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Project Management & Methodologies"
+      },
+      {
+        "skill": "docker",
+        "display_name": "Docker",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "azure",
+        "display_name": "Azure",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "linux",
+        "display_name": "Linux",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "aws",
+        "display_name": "AWS",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "git",
+        "display_name": "Git",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "gcp",
+        "display_name": "GCP",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "sre",
+        "display_name": "SRE",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Project Management & Methodologies"
+      },
+      {
+        "skill": "elasticsearch",
+        "display_name": "Elasticsearch",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Databases"
+      },
+      {
+        "skill": "github",
+        "display_name": "GitHub",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "express.js",
+        "display_name": "Express.js",
+        "count": 1,
+        "percentage": 3.4,
+        "category": "Web Frameworks & Libraries"
+      }
+    ],
+    "category_distribution": {
+      "Programming Languages": 30,
+      "Cloud & DevOps": 12,
+      "Data Science & ML": 7,
+      "Databases": 3,
+      "Project Management & Methodologies": 2,
+      "Web Technologies": 1,
+      "Web Frameworks & Libraries": 1
+    }
+  },
+  "combined_skill_analysis": {
+    "total_items_analyzed": 105,
+    "total_skill_mentions": 568,
+    "unique_skills_found": 47,
+    "avg_skills_per_item": 5.41,
+    "top_skills": [
+      {
+        "skill": "python",
+        "display_name": "Python",
+        "count": 91,
+        "percentage": 86.7,
+        "category": "Programming Languages"
+      },
+      {
+        "skill": "sql",
+        "display_name": "SQL",
+        "count": 74,
+        "percentage": 70.5,
+        "category": "Databases"
+      },
+      {
+        "skill": "statistics",
+        "display_name": "Statistics",
+        "count": 40,
+        "percentage": 38.1,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "data analysis",
+        "display_name": "Data Analysis",
+        "count": 40,
+        "percentage": 38.1,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "machine learning",
+        "display_name": "Machine Learning",
+        "count": 37,
+        "percentage": 35.2,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "pandas",
+        "display_name": "Pandas",
+        "count": 36,
+        "percentage": 34.3,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "numpy",
+        "display_name": "NumPy",
+        "count": 36,
+        "percentage": 34.3,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "git",
+        "display_name": "Git",
+        "count": 32,
+        "percentage": 30.5,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "docker",
+        "display_name": "Docker",
+        "count": 32,
+        "percentage": 30.5,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "rest api",
+        "display_name": "REST API",
+        "count": 31,
+        "percentage": 29.5,
+        "category": "Web Frameworks & Libraries"
+      },
+      {
+        "skill": "java",
+        "display_name": "Java",
+        "count": 23,
+        "percentage": 21.9,
+        "category": "Programming Languages"
+      },
+      {
+        "skill": "agile",
+        "display_name": "Agile",
+        "count": 23,
+        "percentage": 21.9,
+        "category": "Project Management & Methodologies"
+      },
+      {
+        "skill": "javascript",
+        "display_name": "JavaScript",
+        "count": 12,
+        "percentage": 11.4,
+        "category": "Programming Languages"
+      },
+      {
+        "skill": "django",
+        "display_name": "Django",
+        "count": 7,
+        "percentage": 6.7,
+        "category": "Web Frameworks & Libraries"
+      },
+      {
+        "skill": "flask",
+        "display_name": "Flask",
+        "count": 7,
+        "percentage": 6.7,
+        "category": "Web Frameworks & Libraries"
+      },
+      {
+        "skill": "generative ai",
+        "display_name": "Generative AI",
+        "count": 6,
+        "percentage": 5.7,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "tableau",
+        "display_name": "Tableau",
+        "count": 4,
+        "percentage": 3.8,
+        "category": "Data Visualization"
+      },
+      {
+        "skill": "power bi",
+        "display_name": "Power BI",
+        "count": 4,
+        "percentage": 3.8,
+        "category": "Data Visualization"
+      },
+      {
+        "skill": "aws",
+        "display_name": "AWS",
+        "count": 3,
+        "percentage": 2.9,
+        "category": "Cloud & DevOps"
+      },
+      {
+        "skill": "llm",
+        "display_name": "LLM",
+        "count": 3,
+        "percentage": 2.9,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "apache spark",
+        "display_name": "Apache Spark",
+        "count": 1,
+        "percentage": 1.0,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "etl",
+        "display_name": "ETL",
+        "count": 1,
+        "percentage": 1.0,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "data warehousing",
+        "display_name": "Data Warehousing",
+        "count": 1,
+        "percentage": 1.0,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "airflow",
+        "display_name": "Airflow",
+        "count": 1,
+        "percentage": 1.0,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "react",
+        "display_name": "React",
+        "count": 1,
+        "percentage": 1.0,
+        "category": "Web Frameworks & Libraries"
+      },
+      {
+        "skill": "node.js",
+        "display_name": "Node.js",
+        "count": 1,
+        "percentage": 1.0,
+        "category": "Web Frameworks & Libraries"
+      },
+      {
+        "skill": "html",
+        "display_name": "HTML",
+        "count": 1,
+        "percentage": 1.0,
+        "category": "Web Technologies"
+      },
+      {
+        "skill": "css",
+        "display_name": "CSS",
+        "count": 1,
+        "percentage": 1.0,
+        "category": "Web Technologies"
+      },
+      {
+        "skill": "tensorflow",
+        "display_name": "TensorFlow",
+        "count": 1,
+        "percentage": 1.0,
+        "category": "Data Science & ML"
+      },
+      {
+        "skill": "pytorch",
+        "display_name": "PyTorch",
+        "count": 1,
+        "percentage": 1.0,
+        "category": "Data Science & ML"
+      }
+    ],
+    "category_distribution": {
+      "Data Science & ML": 206,
+      "Programming Languages": 127,
+      "Cloud & DevOps": 76,
+      "Databases": 75,
+      "Web Frameworks & Libraries": 48,
+      "Project Management & Methodologies": 25,
+      "Data Visualization": 8,
+      "Web Technologies": 3
+    },
+    "skills_by_source": {
+      "Indeed": {
+        "python": 16,
+        "sql": 16,
+        "machine learning": 15,
+        "statistics": 15,
+        "pandas": 15,
+        "numpy": 15,
+        "data analysis": 15,
+        "generative ai": 1,
+        "apache spark": 1,
+        "etl": 1
+      },
+      "LinkedIn": {
+        "python": 57,
+        "sql": 56,
+        "git": 31,
+        "rest api": 31,
+        "docker": 31,
+        "data analysis": 25,
+        "statistics": 25,
+        "java": 23,
+        "agile": 23,
+        "machine learning": 22
+      }
+    }
+  },
+  "mining_stats": {
+    "total_jobs": 76,
+    "total_repos": 29,
+    "jobs_by_source": {
+      "Indeed": 16,
+      "LinkedIn": 60
+    },
+    "repos_by_language": {
+      "Python": 18,
+      "JavaScript": 11
+    }
+  }
+}
