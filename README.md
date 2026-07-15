@@ -206,10 +206,10 @@ Developed for **Web Information & Mining (WI&M) — Semester 6**:
 
 | Team Member | Enrollment ID | Role & Contribution |
 | :--- | :--- | :--- |
-| **Manish Kumar Choudhary** | `92301751063` | Data Mining & Backend Architecture |
-| **Pulkit Jain** | `92301751007` | NLP Engine & Data Processing |
-| **Jaishree Gandhi** | `92301751075` | Frontend Application & Data Visualization |
-| **Bavar Vijay Singh Mali** | `92301751039` | Market Analysis & Trend Forecasting |
+
+| **Jaishree Gandhi** | @JaishreeGandhi | Frontend, Data Engineering & Visualization |
+| **Manish Kumar Choudhary** | @Manish-0405 | Data Mining & Backend Architecture |
+| **Pulkit Jain** || NLP Engine & Data Processing |
 
 ---
 
