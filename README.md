@@ -202,14 +202,7 @@ npm run dev
 
 ## Project Team & Authors
 
-Developed for **Web Information & Mining (WI&M) — Semester 6**:
-
-| Team Member | Enrollment ID | Role & Contribution |
-| :--- | :--- | :--- |
-
-| **Jaishree Gandhi** | @JaishreeGandhi | Frontend, Data Engineering & Visualization |
-| **Manish Kumar Choudhary** | @Manish-0405 | Data Mining & Backend Architecture |
-| **Pulkit Jain** || NLP Engine & Data Processing |
+| <a href="https://github.com/JaishreeGandhi"><img src="https://github.com/JaishreeGandhi.png?size=100" width="100px;" alt="Jaishree Gandhi"/></a> | <a href="https://github.com/Manish-0405"><img src="https://github.com/Manish-0405.png?size=100" width="100px;" alt="Manish Kumar Choudhary"/></a> | <a href="https://github.com/Pulkit230405"><img src="https://github.com/Pulkit230405.png?size=100" width="100px;" alt="Pulkit Jain"/></a> |
 
 ---
 
